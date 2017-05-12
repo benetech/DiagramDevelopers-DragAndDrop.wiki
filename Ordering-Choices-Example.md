@@ -1,4 +1,5 @@
 # Order Interaction Case for 5 choices
+## Provided by Wayne Dick
 **Blind or Severe Low Vision Perspective (Shuttle Sort)**
 
 ## Pass 1 Top to Bottom
