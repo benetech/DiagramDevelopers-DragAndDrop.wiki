@@ -21,3 +21,5 @@ This support has largely been addressed in the preceding sections. Suitable widg
 
 ## When to Use the Drag and Drop Metaphor
 [To be completed.]
+
+## References
