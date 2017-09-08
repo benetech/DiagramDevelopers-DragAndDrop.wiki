@@ -5,3 +5,4 @@
 * [[Meeting12.16.2016]] Minutes
 * [[Meeting02.16.2017]] Minutes
 * [[Meeting05.12.2017]] Minutes
+* [[Meeting09.06.2017]] Minutes
