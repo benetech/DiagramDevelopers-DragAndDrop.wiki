@@ -28,6 +28,13 @@ Two subcases should be noted. In the first case, the input events themselves (e.
 
 Keyboard access becomes tedious for the user if the number of potential sources and destinations is large (e.g., moving an object on a plane in an educational game or simulation). This problem is amplified if a screen reader is to be used, as it is not possible to gain a quick overview of the available sources or destinations, and navigating among them can be a slow process with output in speech or braille. If the number of drag and drop operations required to complete a task is large, carrying them out with a keyboard interface likewise becomes significantly time consuming. If a screen reader is used, the time taken to complete the task is further increased by the need to review the available objects to be dragged and dropped, including the effects of previous such operations.
 
+## Consequences of the Drag and Drop Operation
+The effects of a drag and drop operation must be made perspicuous to the user. To achieve this, it is necessary not only that effects be plainly visible in the user interface, but that they also be conveyed to assistive technologies via applicable accessibility APIs.
+
+A noteworthy special case occurs where the application moves the object being dropped from the destination chosen by the user to another destination. For example, in a chemistry simulation, a dropped electron may be immediately moved from the location chosen by the user to an outer electron shell in accordance with the physical laws that the simulation depicts. As a second example, an object which is dropped into a grid may be moved to the destination which is geometrically closest to the point on the screen at which the drop action takes place, thus correcting for inaccuracies on the part of the user. Such correction is likely to benefit users who, though capable of operating a touch screen or pointing device, encounter dificulty in positioning objects precisely.
+
+In general, if an object moves upon being dropped, the final destination must be made clear to the user, for example through a visual animation that shows the movement, and via an appropriate notification delivered to accessibility APIs (e.g., a message describing the effects of the drop).
+
 ## Speech Input
 To support speech input, the user needs to be able conveniently to refer to the object which is to be manipulated, and to specify the destination. Where the presentation of the user interface makes this difficult to achieve, an alternative means of requesting the desired operation must be provided. For example, selecting from among a large number of objects located in a plane is difficult to do via speech input unless the coordinates or other means of reference are readily obtainable.
 
