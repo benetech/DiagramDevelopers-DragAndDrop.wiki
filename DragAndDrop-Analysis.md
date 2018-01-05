@@ -1,10 +1,12 @@
 # Introduction
 The notes collected in this document complement other documents developed by the DIAGRAM Developers' Drag and Drop Sub-Committee. Herein, we discuss the accessibility of drag and drop interactions in general terms, distinguish different types of drag and drop interactions which are germane to accessibility, and examine their implications. Educational applications are the focus of this effort, but, due to the nature of the subject-matter, the findings of the analysis are more generally applicable.
 
+These notes should be read in combination with the examples collected in the [accompanying spreadsheet](https://docs.google.com/spreadsheets/d/1GJ-CTczylYjjt-fWB7J8dea6sjm17E4sbkFWsa6dXxo/edit#gid=0).
+
 # Classifying Drag and Drop Interactions
 Drag and drop interaction is an instance of direct manipulation: the user moves an on-screen object from a source (starting position) to a destination (final position). This operation can be performed by the user directly if a pointing device or touch input can be controlled with sufficient precision to allow both the source (hence the object to be operated upon) and the destination to be specified. The source, destination and object are typically displayed visually, but auditory or tactile output can also be provided, thus making the interaction non-visually accessible.
 
-## Examples
+## Examples of Accessible Approaches to Drag and Drop
 * Drag and drop interaction with a mouse or touch screen, coordinated with a visual display.
 * Drag and drop interaction with speech output (e.g., reading the objects encountered as the user finds the source location, the objects passed over as the object moves, and the destination). This can be effectively implemented on a touch screen.
 * Drag and drop interaction on a dynamic tactile graphics display, with touch or mouse input and tactile output. (It isn't clear whether this has actually been implemented. The tactile displays developed in the [HyperBraille Project](http://www.hyperbraille.de/?lang=en) should be capable of it, as should be the [Graphiti display device](http://www.orbitresearch.com/graphiti.php) currently under development by Orbit Research and the American Printing House for the blind.)
@@ -21,7 +23,7 @@ implementation, they may be selected by holding down a modifier key
 (conventionally the shift key) while using cursor movement keys to bring
 focus to each of the objects to be selected. In the second case, the objects do not occur contiguously, and therefore each is selected via an explicit keyboard action (e.g., by the space bar while holding down the control key to sustain the selection operation). These examples of keyboard behavior are illustrative only. Alternative designs are possible.
 
-In some applications of drag and drop, the keyboard user need only specify the source and the destination, whereas in other applications the path to the destination, including objects traversed along the route are significant. See the examples enumerated in the separate spreadsheet.
+In some applications of drag and drop, the keyboard user need only specify the source and the destination, whereas in other applications the path to the destination, including objects traversed along the route are significant. See the examples enumerated in the accompanying spreadsheet.
 
 If the path from source to destination is significant, then it is necessary to complicate the keyboard interface. The best design to adopt depends on the nature of the interaction, including the actions that can be performed along the route.
 
@@ -34,7 +36,7 @@ Keyboard access becomes tedious for the user if the number of potential sources 
 ## Consequences of the Drag and Drop Operation
 The effects of a drag and drop operation must be made perspicuous to the user. To achieve this, it is necessary not only that effects be plainly visible in the user interface, but that they also be conveyed to assistive technologies via applicable accessibility APIs.
 
-A noteworthy special case occurs where the application moves the object being dropped from the destination chosen by the user to another destination. For example, in a chemistry simulation, a dropped electron may be immediately moved from the location chosen by the user to an outer electron shell in accordance with the physical laws that the simulation depicts. As a second example, an object which is dropped into a grid may be moved to the destination which is geometrically closest to the point on the screen at which the drop action takes place, thus correcting for inaccuracies on the part of the user. Such correction is likely to benefit users who, though capable of operating a touch screen or pointing device, encounter dificulty in positioning objects precisely.
+A noteworthy special case occurs where the application moves the object being dropped from the destination chosen by the user to another destination. For example, in a chemistry simulation, a dropped electron may be immediately moved from the location chosen by the user to an outer electron shell in accordance with the physical laws that the simulation depicts. As a second example, an object which is dropped into a grid may be moved to the destination which is geometrically closest to the point on the screen at which the drop action takes place, thus correcting for inaccuracies on the part of the user. Such correction is likely to benefit users who, though capable of operating a touch screen or pointing device, encounter difficulty in positioning objects precisely.
 
 In general, if an object moves upon being dropped, the final destination must be made clear to the user, for example through a visual animation that shows the movement, and via an appropriate notification delivered to accessibility APIs (e.g., a message describing the effects of the drop).
 
