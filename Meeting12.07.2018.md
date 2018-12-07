@@ -1,10 +1,10 @@
 # Drag and Drop 12/07/18
 
 ## Present: 
-Charles, Jason, 
+Charles, Jason, Sina, Bruce, Richard
 
 ## Audio Recording
-Here is a link to the audio recording and text transcript.
+Here is a [link to the audio recording](https://benetech.zoom.us/recording/play/HJOt4KvGCXs2DeTAbYSmjr5XcbByvZY1d6OYQ5LZqRUmE9jFM0D_CyHNIJPkMUJe?continueMode=true)and text transcript.
 
 ## Agenda
 
@@ -28,6 +28,5 @@ Jason: We still need to turn the Analysis into concrete guidance.
 Action Charles to export to TSV and put into Github Repo, then link to from wiki
 
 Webinar: Privacy and Personalization through the lens of Accessibility. (Passcodes Paper from Richard)
-
 
 
