@@ -9,4 +9,4 @@ Any [[Meeting Minutes]] should be recorded here.
 * Here is an [[DragAndDrop Analysis]] 
 * Here is an interaction for [[Ordering Choices Example]]
 * [Classifying Drag and Drop Interactions](https://docs.google.com/document/d/1zMPpV5hfftmkUuGfrNc0wocQgeIl1MUf0WEfGSxGA1E/edit?usp=sharing)
-* Here is the [Google Sheet](https://docs.google.com/spreadsheets/d/1GJ-CTczylYjjt-fWB7J8dea6sjm17E4sbkFWsa6dXxo/edit?usp=sharing)
+* [Accessible Drag and Drop Analysis](https://docs.google.com/spreadsheets/d/1GJ-CTczylYjjt-fWB7J8dea6sjm17E4sbkFWsa6dXxo/edit?usp=sharing)
