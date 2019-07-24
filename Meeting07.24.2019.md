@@ -4,7 +4,7 @@
 Charles, Jason, Sina, Jesse
 
 ## Audio Recording
-Here is a [link to the audio recording]()and text transcript.
+Here is a [link to the audio recording](https://benetech.zoom.us/recording/share/9c8uIoy04niwvs12Y6vb-Pf_cx8Zz6j5KAyIeAQsSiewIumekTziMw) and text transcript.
 
 ## Agenda
 
@@ -67,7 +67,6 @@ Jason: will need to figure out what is happening with the fluid example, could b
 Jason: encourages others to continue to file issues and work on this document.
 
 Charles: Another meeting to schedule after August 24th.  Asks Jesse to continue filing issues and updating this document as appropriate.
-
 
 
 
