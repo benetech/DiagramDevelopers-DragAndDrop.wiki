@@ -12,7 +12,7 @@ Here is a [link to the audio recording](https://benetech.zoom.us/recording/share
 
 [Accessible Drag and Drop Analysis, Classifications and Examples](https://benetech.github.io/DiagramDevelopers-DragAndDrop/Drag_and_Drop_Accessibility.html) Document
 
-Jason: ...
+Jason: Make sure that all the other issues that we want open are open and then we can do some editing work and close them and Whatever additional changes we decide we can make and then that will basically close this project for the moment until other information becomes available that suggests we should update it and probably diagram should make it available.
 
 Jason: Developers WG may want to spin up future TF if needed.
 
@@ -32,7 +32,7 @@ Large number of drop targets
 
 Sina: We can remove this if they are covered.
 
-Sina: when you Link to Poet they can use it directly right?
+Sina: when you Link to Phet they can use it directly right?
 
 Jesse: Yes that's correct.
 
@@ -58,7 +58,7 @@ Sina: I will send a research paper and an example.
 
 Jason: Event planner 1 is direction arrow or I/m ctrl + direction to move the item.
 
-Sina: Ctrl key is not a great option.
+Sina: Ctrl key is not a great option to use better to select the object using standard conventions.
 
 Jesse: Need to include this example: lot of drop targets, and when you drop it may move.
 
@@ -67,7 +67,6 @@ Jason: will need to figure out what is happening with the fluid example, could b
 Jason: encourages others to continue to file issues and work on this document.
 
 Charles: Another meeting to schedule after August 24th.  Asks Jesse to continue filing issues and updating this document as appropriate.
-
 
 
 
