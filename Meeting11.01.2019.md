@@ -4,7 +4,7 @@
 Charles, Jason, Richard, KP, Bruce, Jesse, Sina
 
 ## Audio Recording
-Here is a [link to the audio recording]() and text transcript.
+Here is a [link to the audio recording](https://benetech.zoom.us/recording/share/qwP_q4QMBNSrMWZlYm2Gotf2AxxU4z6Eswt5lau51viwIumekTziMw) and text transcript.
 
 ## Discussion
 
