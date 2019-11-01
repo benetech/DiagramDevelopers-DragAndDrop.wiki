@@ -1,7 +1,7 @@
 # Drag and Drop 11/01/19
 
 ## Present: 
-Charles, Jason, Richard, KP, 
+Charles, Jason, Richard, KP, Bruce, Jesse, Sina
 
 ## Audio Recording
 Here is a [link to the audio recording]() and text transcript.
